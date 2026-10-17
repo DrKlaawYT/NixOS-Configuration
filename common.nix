@@ -87,7 +87,6 @@
     unzip
     feh
     mpv
-    gh
     tailscale
     cowsay
     qrrs

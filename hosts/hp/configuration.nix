@@ -31,6 +31,9 @@
     kdePackages.kdenlive
     kdePackages.okular
     mixxx
+    gh
+    tea
+    pavucontrol
   ];
 
 }
