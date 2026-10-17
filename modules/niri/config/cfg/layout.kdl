@@ -1,0 +1,38 @@
+layout {
+  gaps 8
+  center-focused-column "never"
+
+  background-color "transparent"
+
+  preset-column-widths {
+    proportion 0.25
+    proportion 0.5
+    proportion 0.75
+  }
+
+  focus-ring {
+    off
+  }
+
+  border {
+    on
+    width 4
+    active-color "#81a1c1cc"
+    inactive-color "#50505044"
+    urgent-color "#bf616acc"
+  }
+
+  tab-indicator {
+    on
+    position "top"
+    place-within-column
+    gaps-between-tabs 4
+    active-color "#81a1c1cc"
+    inactive-color "#50505044"
+    urgent-color "#bf616acc"
+  }
+
+  insert-hint {
+    off
+  }
+}

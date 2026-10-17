@@ -1,0 +1,30 @@
+{
+  "dankKDEConnect": {
+    "enabled": true
+  },
+  "dankStickerSearch": {
+    "enabled": true
+  },
+  "dankGifSearch": {
+    "enabled": true,
+    "trigger": ":g",
+    "pasteUrlOnly": false,
+    "preferredFormat": "gif"
+  },
+  "usbManager": {
+    "enabled": true
+  },
+  "todoLauncher": {
+    "enabled": true,
+    "tasksData": "[{\"id\":\"1788530227976\",\"text\":\"test 1234\",\"done\":false,\"completionDate\":null},{\"id\":\"1788538389579\",\"text\":\"hello world\",\"done\":true,\"completionDate\":\"2026-09-04\"}]",
+    "trigger": ":t "
+  },
+  "nixPackageRunner": {
+    "enabled": true,
+    "trigger": ":n"
+  },
+  "dankBatteryAlerts": {
+    "enabled": true,
+    "criticalThreshold": 10
+  }
+}

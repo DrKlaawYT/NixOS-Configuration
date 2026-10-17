@@ -1,0 +1,31 @@
+{ pkgs, ...}:
+
+{
+  programs.zsh = {
+      enable = true;
+
+      autosuggestion.enable = true;
+      syntaxHighlighting.enable = true;
+
+      shellAliases = {
+        ff = "fastfetch";
+        f = "fetch";
+        s = "ssh drklaaw@100.105.167.121";
+        rebuild-hp = "sudo nixos-rebuild switch --flake /etc/nixos#hp";
+        upgrade = "sudo nixos-rebuild switch --upgrade";
+      };
+
+      oh-my-zsh = {
+        enable = true;
+        theme = "minimal";
+
+        plugins = [
+            "git"
+            "sudo"
+            "extract"
+            "command-not-found"
+            "z"
+        ];
+      };
+    };
+}
