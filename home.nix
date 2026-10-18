@@ -9,6 +9,7 @@
     ./modules/niri
     ./modules/gtk
     ./modules/fetch
+    ./modules/spicetify
     inputs.areofyl-fetch.homeManagerModules.default
   ];
 

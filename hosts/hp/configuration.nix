@@ -14,6 +14,7 @@
   environment.systemPackages = with pkgs; [
     signal-desktop
     telegram-desktop
+    discord
     prismlauncher
     lavat
     tor-browser
@@ -25,7 +26,6 @@
     obs-studio
     obsidian
     spotify
-    spicetify-cli
     gnome-boxes
     kdePackages.kolourpaint
     kdePackages.kdenlive
