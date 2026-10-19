@@ -35,20 +35,21 @@ binds {
     Mod+Shift+E                         hotkey-overlay-title="Open Nautilus" { spawn "nautilus"; }
 
     // ─── Media Controls ───
-    XF86AudioRaiseVolume                allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_SINK@ 0.05+"; }
-    Ctrl+Alt+Up                         allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_SINK@ 0.05+"; }
-    XF86AudioLowerVolume                allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_SINK@ 0.05-"; }
-    Ctrl+Alt+Down                       allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_SINK@ 0.05-"; }
-    XF86AudioMute                       allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_SINK@ toggle"; }
-    Ctrl+Alt+Backspace                  allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_SINK@ toggle"; }
-    XF86AudioMicMute                    allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_SOURCE@ toggle"; }
-    Ctrl+Alt+Shift+Backspace            allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_SOURCE@ toggle"; }
-    XF86AudioNext                       allow-when-locked=true { spawn-sh "playerctl next"; }
-    Ctrl+Alt+Right                      allow-when-locked=true { spawn-sh "playerctl next"; }
-    XF86AudioPrev                       allow-when-locked=true { spawn-sh "playerctl previous"; }
-    Ctrl+Alt+Left                       allow-when-locked=true { spawn-sh "playerctl previous"; }
-    XF86AudioPlay                       allow-when-locked=true { spawn-sh "playerctl play-pause"; }
-    Ctrl+Alt+Space                      allow-when-locked=true { spawn-sh "playerctl play-pause"; }
+    XF86AudioRaiseVolume                allow-when-locked=true { spawn-sh "wpctl" "set-volume" "@DEFAULT_SINK@" "0.05+"; }
+    Ctrl+Alt+Up                         allow-when-locked=true { spawn-sh "wpctl" "set-volume" "@DEFAULT_SINK@" "0.05+"; }
+    XF86AudioLowerVolume                allow-when-locked=true { spawn-sh "wpctl" "set-volume" "@DEFAULT_SINK@" "0.05-"; }
+    Ctrl+Alt+Down                       allow-when-locked=true { spawn-sh "wpctl" "set-volume" "@DEFAULT_SINK@" "0.05-"; }
+    XF86AudioMute                       allow-when-locked=true { spawn-sh "wpctl" "set-mute" "@DEFAULT_SINK@" "toggle"; }
+    Ctrl+Alt+Backspace                  allow-when-locked=true { spawn-sh "wpctl" "set-mute" "@DEFAULT_SINK@" "toggle"; }
+    XF86AudioMicMute                    allow-when-locked=true { spawn-sh "wpctl" "set-mute" "@DEFAULT_SOURCE@" "toggle"; }
+    Ctrl+Alt+Shift+Backspace            allow-when-locked=true { spawn-sh "wpctl" "set-mute" "@DEFAULT_SOURCE@" "toggle"; }
+    XF86AudioNext                       allow-when-locked=true { spawn-sh "playerctl" "next"; }
+    Ctrl+Alt+Right                      allow-when-locked=true { spawn-sh "playerctl" "next"; }
+    XF86AudioPrev                       allow-when-locked=true { spawn-sh "playerctl" "previous"; }
+    Ctrl+Alt+Left                       allow-when-locked=true { spawn-sh "playerctl" "previous"; }
+    XF86AudioPlay                       allow-when-locked=true { spawn-sh "playerctl" "play-pause"; }
+    Ctrl+Alt+Space                      allow-when-locked=true { spawn-sh "playerctl" "play-pause"; }
+    Ctrl+Alt+Shift+Space                allow-when-locked=true { spawn "pavucontrol"; }
 
     // ─── Brightness Controls ───
     XF86MonBrightnessUp                 allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "+10%"; }
