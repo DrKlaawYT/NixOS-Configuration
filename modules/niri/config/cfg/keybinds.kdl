@@ -21,14 +21,14 @@ binds {
     // --- Other ---
     Mod+Space                           hotkey-overlay-title="Open Spotlight Search" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
     Mod+ALT+Shift+L                     hotkey-overlay-title="Lock Screen" { spawn "dms" "ipc" "lock" "lock"; }
-    Mod+Down                            hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "eDP-1" "transform" "normal"; }
-    Mod+Right                           hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "eDP-1" "transform" "90"; }
-    Mod+Up                              hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "eDP-1" "transform" "180"; }
-    Mod+Left                            hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "eDP-1" "transform" "270"; }
-    Mod+Ctrl+Down                       hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "normal"; }
-    Mod+Ctrl+Right                      hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "90"; }
-    Mod+Ctrl+Up                         hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "180"; }
-    Mod+Ctrl+Left                       hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "270"; }
+    Mod+Down                            allow-when-locked=true hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "eDP-1" "transform" "normal"; }
+    Mod+Right                           allow-when-locked=true hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "eDP-1" "transform" "90"; }
+    Mod+Up                              allow-when-locked=true hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "eDP-1" "transform" "180"; }
+    Mod+Left                            allow-when-locked=true hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "eDP-1" "transform" "270"; }
+    Mod+Ctrl+Down                       allow-when-locked=true hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "normal"; }
+    Mod+Ctrl+Right                      allow-when-locked=true hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "90"; }
+    Mod+Ctrl+Up                         allow-when-locked=true hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "180"; }
+    Mod+Ctrl+Left                       allow-when-locked=true hotkey-overlay-title="Flip Display Up" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "270"; }
 
     // Please choose your own file manager.
     Mod+E                               hotkey-overlay-title="Open Yazi" { spawn "alacritty" "-e" "yazi"; }
