@@ -98,6 +98,7 @@
     qalculate-qt
     playerctl
     yazi
+    localsend
 
     cargo
     rustc
