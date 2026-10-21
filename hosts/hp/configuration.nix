@@ -26,6 +26,7 @@
     obs-studio
     obsidian
     spotify
+    aonsoku
     gnome-boxes
     kdePackages.kolourpaint
     kdePackages.kdenlive
