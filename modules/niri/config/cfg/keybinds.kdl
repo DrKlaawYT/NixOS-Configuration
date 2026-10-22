@@ -8,7 +8,6 @@ binds {
     // ─── Applications ───
     Mod+Return                          hotkey-overlay-title="Open Alacritty" { spawn "alacritty"; }
     Mod+Shift+Return                    hotkey-overlay-title="Open Tmux" { spawn "alacritty" "-e" "tmux"; }
-    Mod+Alt+Return                    hotkey-overlay-title="Open Tmux" { spawn "alacritty" "-e" "ssh drklaaw@100.105.167.121"; }
     Mod+B                               hotkey-overlay-title="Open Librewolf" { spawn "librewolf"; }
     Mod+Shift+B                         hotkey-overlay-title="Open Chromium" { spawn "chromium"; }
     // Mod+M                               hotkey-overlay-title="Open Ratune" { spawn "alacritty" "-e" "/home/drklaaw/.cargo/bin//ratune"; }
@@ -166,9 +165,9 @@ binds {
     Mod+N                               { maximize-window-to-edges; }
 
     // ─── Screenshots ───
-    CTRL+Shift+1                        hotkey-overlay-title="Take Area Screenshot" { screenshot; }
-    CTRL+Shift+2                        hotkey-overlay-title="Take Full Screenshot" { screenshot-screen; }
-    CTRL+Shift+3                        hotkey-overlay-title="Take Window Screenshot" { screenshot-window; }
+    Mod+Shift+1                        hotkey-overlay-title="Take Area Screenshot" { screenshot; }
+    Mod+Shift+2                        hotkey-overlay-title="Take Full Screenshot" { screenshot-screen; }
+    Mod+Shift+3                        hotkey-overlay-title="Take Window Screenshot" { screenshot-window; }
 
     // ─── Emergency Escape Key ───
     // Use this when a fullscreen app blocks your keybinds.
