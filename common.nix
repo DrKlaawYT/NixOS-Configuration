@@ -99,6 +99,7 @@
     playerctl
     yazi
     localsend
+    goverlay
 
     cargo
     rustc
