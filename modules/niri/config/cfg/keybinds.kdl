@@ -11,7 +11,7 @@ binds {
     Mod+B                               hotkey-overlay-title="Open Librewolf" { spawn "librewolf"; }
     Mod+Shift+B                         hotkey-overlay-title="Open Chromium" { spawn "chromium"; }
     // Mod+M                               hotkey-overlay-title="Open Ratune" { spawn "alacritty" "-e" "/home/drklaaw/.cargo/bin//ratune"; }
-    Mod+M                               hotkey-overlay-title="Open Aonsoku" { spawn "aonsoku"; }
+    Mod+M                               hotkey-overlay-title="Open Aonsoku" { spawn "Aonsoku"; }
     Mod+Shift+M                         hotkey-overlay-title="Open Spotify" { spawn "spotify"; }
     Mod+G                               hotkey-overlay-title="Open Steam" { spawn "steam"; }
     Mod+Shift+G                         hotkey-overlay-title="Open Heroic Launcher" { spawn "heroic"; }
