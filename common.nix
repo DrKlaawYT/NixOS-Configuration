@@ -100,6 +100,7 @@
     yazi
     localsend
     goverlay
+    zenity
 
     cargo
     rustc
