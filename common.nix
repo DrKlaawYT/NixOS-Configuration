@@ -98,6 +98,7 @@
     qalculate-qt
     playerctl
     yazi
+    bat
     localsend
     goverlay
     zenity
