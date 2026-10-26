@@ -19,6 +19,7 @@ binds {
     Mod+T                               hotkey-overlay-title="Open Qalculate" { spawn "alacritty" "-e" "qalc"; }
     CTRL+Shift+ESCAPE                   hotkey-overlay-title="Open Btop++" { spawn "alacritty" "-e" "btop"; }
     Mod+D                               hotkey-overlay-title="Open Bluetui" { spawn "alacritty" "-e" "bluetui"; }
+    Mod+Shift+D                         hotkey-overlay-title="Open Nmtui" { spawn "alacritty" "-e" "nmtui"; }
 
     // --- Other ---
     Mod+Space                           hotkey-overlay-title="Open Spotlight Search" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
