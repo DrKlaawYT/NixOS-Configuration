@@ -102,6 +102,7 @@
     localsend
     goverlay
     zenity
+    qbittorrent
 
     cargo
     rustc
