@@ -20,6 +20,7 @@ binds {
     CTRL+Shift+ESCAPE                   hotkey-overlay-title="Open Btop++" { spawn "alacritty" "-e" "btop"; }
     Mod+D                               hotkey-overlay-title="Open Bluetui" { spawn "alacritty" "-e" "bluetui"; }
     Mod+Shift+D                         hotkey-overlay-title="Open Nmtui" { spawn "alacritty" "-e" "nmtui"; }
+    Mod+A                               hotkey-overlay-title="Open Localsend" { spawn "localsend"; }
 
     // --- Other ---
     Mod+Space                           hotkey-overlay-title="Open Spotlight Search" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
