@@ -35,6 +35,7 @@
     gh
     tea
     lxqt.pavucontrol-qt
+    texliveFull
   ];
 
 }
