@@ -36,6 +36,7 @@
     tea
     lxqt.pavucontrol-qt
     texliveFull
+    librepods
   ];
 
 }
