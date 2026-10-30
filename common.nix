@@ -103,6 +103,7 @@
     goverlay
     zenity
     qbittorrent
+    ttyclock
 
     cargo
     rustc

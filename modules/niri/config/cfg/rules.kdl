@@ -1,3 +1,5 @@
+prefer-no-csd
+
 window-rule {
   clip-to-geometry true
   background-effect {
