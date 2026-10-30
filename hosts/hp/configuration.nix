@@ -34,7 +34,7 @@
     mixxx
     gh
     tea
-    pavucontrol
+    lxqt.pavucontrol-qt
   ];
 
 }
