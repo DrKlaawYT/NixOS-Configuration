@@ -68,7 +68,6 @@
           };
 	};
       };
-    };
 
     tailscale = {
       enable = true;
