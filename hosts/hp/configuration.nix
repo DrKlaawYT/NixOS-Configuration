@@ -38,6 +38,7 @@
     texliveFull
     librepods
     chess-tui
+    stockfish
   ];
 
 }
