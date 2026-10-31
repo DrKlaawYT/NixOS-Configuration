@@ -51,6 +51,23 @@
           user = "drklaaw";
         };
       };
+
+      keyd = {
+        enable = true;
+
+	keyboards.default = {
+          ids = [ "*" ];
+            settings = {
+              main = {
+                "alt.h" = "left";
+                "alt.j" = "down";
+                "alt.k" = "up";
+                "alt.l" = "right";
+              };
+            };
+          };
+	};
+      };
     };
 
     tailscale = {
