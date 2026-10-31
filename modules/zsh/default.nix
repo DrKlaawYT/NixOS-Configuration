@@ -14,6 +14,7 @@
         rebuild-hp = "sudo nixos-rebuild switch --flake /etc/nixos#hp";
         upgrade = "sudo nixos-rebuild switch --upgrade";
 	matrix = "cmatrix -C magenta -u 10 -b";
+	chess = "chess-tui -e /run/current-system/sw/bin/stockfish";
       };
 
       oh-my-zsh = {
