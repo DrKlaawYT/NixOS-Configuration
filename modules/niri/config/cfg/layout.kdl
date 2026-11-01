@@ -1,4 +1,11 @@
 layout {
+  struts {
+    left 0
+    right 30
+    top 0
+    bottom 0
+  }
+
   gaps 8
   center-focused-column "never"
 
