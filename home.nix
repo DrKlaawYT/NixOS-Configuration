@@ -15,7 +15,7 @@
   home = {
     username = "drklaaw";
     homeDirectory = "/home/drklaaw";
-    stateVersion = "unstable";
+    stateVersion = "26.05";
   };
 
   programs = {
