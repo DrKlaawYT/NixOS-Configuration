@@ -104,6 +104,7 @@
     zenity
     qbittorrent
     tty-clock
+    libreoffice
 
     cargo
     rustc
