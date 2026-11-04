@@ -16,6 +16,9 @@
     username = "drklaaw";
     homeDirectory = "/home/drklaaw";
     stateVersion = "26.05";
+    packages = with pkgs; [
+      ydotool
+    ];
   };
 
   programs = {
