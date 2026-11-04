@@ -105,6 +105,7 @@
     qbittorrent
     tty-clock
     libreoffice
+    ydotool
 
     cargo
     rustc
