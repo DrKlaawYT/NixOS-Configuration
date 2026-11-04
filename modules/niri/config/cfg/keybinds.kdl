@@ -21,10 +21,10 @@ binds {
     Mod+D                               hotkey-overlay-title="Open Bluetui" { spawn "alacritty" "-e" "bluetui"; }
     Mod+Shift+D                         hotkey-overlay-title="Open Nmtui" { spawn "alacritty" "-e" "nmtui"; }
     Mod+A                               hotkey-overlay-title="Open Localsend" { spawn "localsend_app"; }
-    Mod+S                               hotkey-overlay-title="Open Wallpaper Selector" { spawn "dms" "ipc" "call" "wallpaperCarousel" "open"; }
 
     // --- Other ---
     Mod+Space                           hotkey-overlay-title="Open Spotlight Search" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
+    Mod+Shift+Space                     hotkey-overlay-title="Open Wallpaper Selector" { spawn "dms" "ipc" "call" "wallpaperCarousel" "open"; }
     Mod+ALT+Shift+L                     hotkey-overlay-title="Lock Screen" { spawn "dms" "ipc" "lock" "lock"; }
     Mod+Down                            allow-when-locked=true hotkey-overlay-title="Flip Primary Display Down" { spawn "niri" "msg" "output" "eDP-1" "transform" "normal"; }
     Mod+Right                           allow-when-locked=true hotkey-overlay-title="Flip Primary Display Right" { spawn "niri" "msg" "output" "eDP-1" "transform" "90"; }

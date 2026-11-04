@@ -178,7 +178,7 @@
       }
     }
   ],
-  "currentThemeName": "custom",
+  "currentThemeName": "dynamic",
   "customThemeFile": "/home/drklaaw/.config/DankMaterialShell/themes/catppuccin/theme.json",
   "registryThemeVariants": {
     "amoledBlack": {
@@ -282,7 +282,8 @@
       ]
     }
   ],
-  "currentThemeCategory": "custom",
+  "currentThemeCategory": "dynamic",
+  "matugenSourceMode": "darkness",
   "niriLayoutBorderSize": -1,
   "mouseAccelSpeed": 0,
   "keyboardLayouts": "us,ua,ru",
@@ -515,7 +516,7 @@
     {
       "id": "notifications",
       "w": 3,
-      "h": 5,
+      "h": 4,
       "col": 3,
       "row": 1
     },
@@ -560,6 +561,13 @@
       "h": 1,
       "col": 4,
       "row": 0
+    },
+    {
+      "id": "plugin_quickCapture",
+      "w": 3,
+      "h": 1,
+      "col": 3,
+      "row": 5
     }
   ],
   "dashOptions": {
@@ -591,6 +599,9 @@
   "acSuspendTimeout": 3600,
   "acPostLockMonitorTimeout": 60,
   "lockBeforeSuspend": true,
+  "terminalPalette": "default",
+  "matugenTemplateHyprland": true,
+  "matugenTemplateMangowc": true,
   "notificationOverlayEnabled": true,
   "notificationPopupBodyInvokesAction": true,
   "notificationShowTimeoutBar": true,
@@ -778,6 +789,22 @@
         "displayPreferences": [
           "all"
         ]
+      }
+    },
+    {
+      "id": "dw_1793779761918_5gfq8jt7g",
+      "widgetType": "activateLinux",
+      "name": "Activate Linux Watermark",
+      "enabled": true,
+      "config": {
+        "displayPreferences": [
+          "all"
+        ],
+        "customizeText": false,
+        "clickThrough": true,
+        "syncPositionAcrossScreens": true,
+        "showOnOverview": true,
+        "showOnOverlay": true
       }
     }
   ],
