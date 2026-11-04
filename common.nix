@@ -92,6 +92,7 @@
     feh
     mpv
     tailscale
+    ydotool
     cowsay
     qrrs
     tmux
