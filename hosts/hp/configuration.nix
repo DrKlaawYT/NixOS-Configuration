@@ -39,6 +39,7 @@
     librepods
     chess-tui
     stockfish
+    ydotool
   ];
 
 }
