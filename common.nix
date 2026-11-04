@@ -70,7 +70,6 @@
     dux-shell.enable = true;
     steam.enable = true;
     zsh.enable = true;
-    ydotool.enable = true;
   };
   
   services.flatpak.enable = true;
