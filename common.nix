@@ -53,6 +53,10 @@
       };
     };
 
+    ydotool = {
+      enable = true;
+    };
+
     tailscale = {
       enable = true;
     };
