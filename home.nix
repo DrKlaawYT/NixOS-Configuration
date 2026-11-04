@@ -30,6 +30,5 @@
       };
     };
     neovim.enable = true;
-    ydotool.enable = true;
   };
 }
