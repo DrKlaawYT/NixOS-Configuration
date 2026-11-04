@@ -283,7 +283,7 @@
     }
   ],
   "currentThemeCategory": "dynamic",
-  "matugenSourceMode": "darkness",
+  "matugenSourceMode": "dominant",
   "niriLayoutBorderSize": -1,
   "mouseAccelSpeed": 0,
   "keyboardLayouts": "us,ua,ru",
@@ -789,22 +789,6 @@
         "displayPreferences": [
           "all"
         ]
-      }
-    },
-    {
-      "id": "dw_1793779761918_5gfq8jt7g",
-      "widgetType": "activateLinux",
-      "name": "Activate Linux Watermark",
-      "enabled": true,
-      "config": {
-        "displayPreferences": [
-          "all"
-        ],
-        "customizeText": false,
-        "clickThrough": true,
-        "syncPositionAcrossScreens": true,
-        "showOnOverview": true,
-        "showOnOverlay": true
       }
     }
   ],
