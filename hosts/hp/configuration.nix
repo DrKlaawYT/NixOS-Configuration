@@ -9,6 +9,7 @@
   networking = {
     hostName = "hp";
     networkmanager.enable = true;
+    ydotool.enable = true;
   };
 
   environment.systemPackages = with pkgs; [
@@ -39,7 +40,6 @@
     librepods
     chess-tui
     stockfish
-    ydotool
   ];
 
 }
