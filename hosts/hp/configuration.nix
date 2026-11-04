@@ -24,6 +24,7 @@
     upower
     cmatrix
     obs-studio
+    gpu-screen-recorder
     obsidian
     spotify
     aonsoku
