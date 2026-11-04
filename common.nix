@@ -70,7 +70,10 @@
     dux-shell.enable = true;
     steam.enable = true;
     zsh.enable = true;
-    valent.enable = true;
+    kdeconnect = {
+      enable = true;
+      package = pkgs.valent;
+    };
   };
   
   services.flatpak.enable = true;
