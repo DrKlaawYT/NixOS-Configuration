@@ -40,6 +40,7 @@
     librepods
     chess-tui
     stockfish
+    heroic
   ];
 
 }
