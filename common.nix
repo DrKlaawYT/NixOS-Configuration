@@ -85,6 +85,7 @@
     tree
     zsh
     fastfetch
+    figlet
     btop
     bluetui
     zip
