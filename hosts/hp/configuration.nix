@@ -41,6 +41,8 @@
     chess-tui
     stockfish
     heroic
+    sunshine
+    moonlight-qt
   ];
 
 }
