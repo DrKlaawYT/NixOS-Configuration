@@ -43,6 +43,7 @@
     heroic
     sunshine
     moonlight-qt
+    andoid-tools
   ];
 
 }
