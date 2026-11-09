@@ -44,6 +44,7 @@
     sunshine
     moonlight-qt
     android-tools
+    ryubing
   ];
 
 }
