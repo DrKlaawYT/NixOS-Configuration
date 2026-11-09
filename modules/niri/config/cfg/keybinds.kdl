@@ -6,21 +6,21 @@ binds {
     Mod+Shift+Slash                    { show-hotkey-overlay; }
 
     // ─── Applications ───
-    Mod+Return                          hotkey-overlay-title="Open Alacritty" { spawn "alacritty"; }
-    Mod+Shift+Return                    hotkey-overlay-title="Open Tmux" { spawn "alacritty" "-e" "tmux"; }
-    Mod+B                               hotkey-overlay-title="Open Librewolf" { spawn "librewolf"; }
-    Mod+Shift+B                         hotkey-overlay-title="Open Chromium" { spawn "chromium"; }
-    // Mod+M                               hotkey-overlay-title="Open Ratune" { spawn "alacritty" "-e" "/home/drklaaw/.cargo/bin//ratune"; }
-    Mod+M                               hotkey-overlay-title="Open Aonsoku" { spawn "Aonsoku"; }
-    Mod+Shift+M                         hotkey-overlay-title="Open Spotify" { spawn "spotify"; }
-    Mod+G                               hotkey-overlay-title="Open Steam" { spawn "steam"; }
-    Mod+Shift+G                         hotkey-overlay-title="Open Heroic Launcher" { spawn "heroic"; }
-    Mod+Shift+N                         hotkey-overlay-title="Open Obsidian" { spawn "obsidian"; }
-    Mod+T                               hotkey-overlay-title="Open Qalculate" { spawn "alacritty" "-e" "qalc"; }
-    CTRL+Shift+ESCAPE                   hotkey-overlay-title="Open Btop++" { spawn "alacritty" "-e" "btop"; }
-    Mod+D                               hotkey-overlay-title="Open Bluetui" { spawn "alacritty" "-e" "bluetui"; }
-    Mod+Shift+D                         hotkey-overlay-title="Open Nmtui" { spawn "alacritty" "-e" "nmtui"; }
-    Mod+A                               hotkey-overlay-title="Open Localsend" { spawn "localsend_app"; }
+    Mod+Return                          hotkey-overlay-title="Open Terminal" { spawn "alacritty"; }
+    Mod+Shift+Return                    { spawn "alacritty" "-e" "tmux"; }
+    Mod+B                               hotkey-overlay-title="Open Browser" { spawn "librewolf"; }
+    Mod+Shift+B                         { spawn "chromium"; }
+    // Mod+M                               { spawn "alacritty" "-e" "/home/drklaaw/.cargo/bin//ratune"; }
+    Mod+M                               hotkey-overlay-title="Open Music" { spawn "Aonsoku"; }
+    Mod+Shift+M                         { spawn "spotify"; }
+    Mod+G                               { spawn "steam"; }
+    Mod+Shift+G                         { spawn "heroic"; }
+    Mod+Shift+N                         hotkey-overlay-title="Open Notes" { spawn "obsidian"; }
+    Mod+T                               hotkey-overlay-title="Open Calculator" { spawn "alacritty" "-e" "qalc"; }
+    CTRL+Shift+ESCAPE                   hotkey-overlay-title="Open Task Manager" { spawn "alacritty" "-e" "btop"; }
+    Mod+D                               hotkey-overlay-title="Open Bluetooth Menu" { spawn "alacritty" "-e" "bluetui"; }
+    Mod+Shift+D                         hotkey-overlay-title="Open Network Manager" { spawn "alacritty" "-e" "nmtui"; }
+    Mod+A                               { spawn "localsend_app"; }
 
     // --- Other ---
     Mod+Space                           hotkey-overlay-title="Open Spotlight Search" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
