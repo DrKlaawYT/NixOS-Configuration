@@ -47,6 +47,8 @@
     ryubing
   ];
 
-  environment.sessionVariables.XDG_DATA_DIRS =
-    "${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}:/run/current-system/sw/share";
+  environment.sessionVariables.XDG_DATA_DIRS = [
+    "${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}"
+    "/run/current-system/sw/share"
+  ];
 }
