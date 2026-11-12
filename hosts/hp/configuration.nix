@@ -45,6 +45,7 @@
     moonlight-qt
     android-tools
     ryubing
+    supertuxkart
   ];
 
   environment.sessionVariables.XDG_DATA_DIRS = [
