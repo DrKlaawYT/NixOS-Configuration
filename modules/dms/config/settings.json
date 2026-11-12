@@ -199,6 +199,7 @@
   "showSeconds": false,
   "padHours12Hour": false,
   "animationDuration": 500,
+  "enableRippleEffects": true,
   "blurBorderEnabled": true,
   "blurBorderOpacity": 0.35,
   "lockDateFormat": "",
@@ -206,9 +207,12 @@
   "fontFamily": "Google Sans Flex SemiBold",
   "monoFontFamily": "JetBrainsMono Nerd Font Mono",
   "displayFontFamily": "DM Serif Display",
+  "fontWeight": 400,
+  "fontScale": 1.12,
   "textRenderType": 0,
   "textRenderQuality": 4,
   "lockScreenShowPowerActions": true,
+  "lockScreenWallpaperFillMode": "",
   "powerMenuGridLayout": true,
   "dockConfigs": [
     {
@@ -284,14 +288,19 @@
   ],
   "currentThemeCategory": "dynamic",
   "matugenSourceMode": "dominant",
+  "floatingWindowSyncGlobal": true,
+  "floatingWindowTransparency": 1,
+  "floatingWindowForegroundTransparency": 1,
   "niriLayoutBorderSize": -1,
   "mouseAccelSpeed": 0,
   "keyboardLayouts": "us,ua,ru",
   "showWeekNumber": true,
   "calendarBackend": "auto",
   "windSpeedUnit": "ms",
+  "syncComponentAnimationSpeeds": true,
   "reduceMotion": false,
   "springBounce": 1,
+  "motionEffect": 0,
   "blurEnabled": true,
   "blurStrength": 0,
   "blurBorderSeeded": true,
@@ -529,7 +538,7 @@
     },
     {
       "id": "media",
-      "w": 3,
+      "w": 6,
       "h": 1,
       "col": 0,
       "row": 5
@@ -573,6 +582,9 @@
   "dashOptions": {
     "overview": {
       "panelRows": 6
+    },
+    "media": {
+      "titleFont": "display"
     }
   },
   "networkPreference": "wifi",
@@ -604,6 +616,9 @@
   "matugenTemplateMangowc": true,
   "notificationOverlayEnabled": true,
   "notificationPopupBodyInvokesAction": true,
+  "lockScreenPowerOffMonitorsOnLock": true,
+  "lockAtStartup": true,
+  "lockScreenVideoEnabled": false,
   "notificationShowTimeoutBar": true,
   "notificationPopupPosition": 0,
   "notificationFocusedMonitor": true,
