@@ -661,8 +661,8 @@
         "notificationButton"
       ],
       "spacing": 0,
-      "innerPadding": 4,
-      "barInsetPadding": -1,
+      "innerPadding": 24,
+      "barInsetPadding": 5,
       "barLengthPadding": 0,
       "bottomGap": 0,
       "attachToScreenEdge": false,
@@ -705,7 +705,7 @@
       "shadowColorMode": "default",
       "shadowCustomColor": "#000000",
       "clickThrough": false,
-      "hoverPopouts": false,
+      "hoverPopouts": true,
       "hoverPopoutDelay": 150,
       "followInterfaceStyle": true,
       "widgetFollowInterfaceStyle": true,
@@ -718,10 +718,10 @@
       "islandReserveThickness": 40,
       "hideOnLastDisplay": false,
       "islandRouteLauncher": "island",
-      "islandRouteNotificationCenter": "follow",
+      "islandRouteNotificationCenter": "island",
       "islandRouteControlCenter": "island",
-      "islandRouteClipboard": "follow",
-      "islandRoutePowerMenu": "follow",
+      "islandRouteClipboard": "island",
+      "islandRoutePowerMenu": "island",
       "islandRouteDash": "island",
       "islandRouteMedia": "island",
       "islandRouteWeather": "island",
@@ -767,7 +767,8 @@
           "id": "tray",
           "enabled": false
         }
-      ]
+      ],
+      "islandNotificationExpand": false
     }
   ],
   "desktopWidgetInstances": [
