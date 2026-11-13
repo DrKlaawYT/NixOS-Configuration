@@ -194,7 +194,7 @@
       }
     }
   },
-  "radiusStrength": 38,
+  "radiusStrength": 25,
   "clockFormat": "auto",
   "showSeconds": false,
   "padHours12Hour": false,
@@ -305,6 +305,7 @@
   "blurStrength": 0,
   "blurBorderSeeded": true,
   "blurLayerOutlineOpacity": 0,
+  "focusRingWidth": 1.5,
   "controlCenterWidgets": [
     {
       "id": "user",
@@ -440,11 +441,11 @@
     {
       "id": "runningApps",
       "enabled": true,
-      "w": 7,
+      "w": 4,
       "h": 1,
       "small": true,
       "col": 0,
-      "row": 8
+      "row": 7
     },
     {
       "id": "edit",
@@ -453,7 +454,7 @@
       "h": 1,
       "small": true,
       "col": 7,
-      "row": 8
+      "row": 7
     },
     {
       "id": "plugin_dankKDEConnect",
@@ -470,6 +471,15 @@
       "h": 1,
       "col": 4,
       "row": 6
+    },
+    {
+      "id": "plugin_orbitBluetooth",
+      "enabled": true,
+      "w": 3,
+      "h": 1,
+      "col": 4,
+      "row": 7,
+      "small": true
     }
   ],
   "appIdSubstitutions": [],
@@ -803,7 +813,8 @@
       "islandBatteryStyle": "duo",
       "islandHomeStatusContent": "battery",
       "islandHomeCompactTight": false,
-      "widgetStyle": "pills"
+      "widgetStyle": "pills",
+      "islandAlongOffset": 0
     },
     {
       "id": "dot1794523593115",
