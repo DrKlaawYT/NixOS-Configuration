@@ -228,7 +228,7 @@
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
-      "spacing": 4,
+      "spacing": 8,
       "itemSpacing": 4,
       "margin": 0,
       "bottomGap": 0,
@@ -701,7 +701,7 @@
       ],
       "spacing": 0,
       "innerPadding": 24,
-      "barInsetPadding": 5,
+      "barInsetPadding": 10,
       "barLengthPadding": 0,
       "bottomGap": 0,
       "attachToScreenEdge": false,
@@ -814,7 +814,8 @@
       "islandHomeStatusContent": "battery",
       "islandHomeCompactTight": false,
       "widgetStyle": "pills",
-      "islandAlongOffset": 0
+      "islandAlongOffset": 0,
+      "islandCompactThickness": 45
     },
     {
       "id": "dot1794523593115",
