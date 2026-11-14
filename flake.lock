@@ -38,6 +38,24 @@
         "type": "github"
       }
     },
+    "horizon-rust": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
+      },
+      "locked": {
+        "lastModified": 1794699675,
+        "narHash": "sha256-Idbt3bIdZBtIl4J+zE28TbCrdfg5/8AIaUG8t7mhsEU=",
+        "owner": "horizon-rust",
+        "repo": "horizon",
+        "rev": "34f07fffe816cf117d2456b35f8f503e6c929b16",
+        "type": "github"
+      },
+      "original": {
+        "owner": "horizon-rust",
+        "repo": "horizon",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1781577229,
@@ -55,6 +73,22 @@
       }
     },
     "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1793726008,
+        "narHash": "sha256-jQp1wKvbwWdLBASTXkSi/VYmDJ5AbBi1WvcMt9HWJC8=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "1d060086d60cb76a40cf37109f979d88a5bd6396",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_3": {
       "locked": {
         "lastModified": 1793540411,
         "narHash": "sha256-fiPJ88izTVucjeo2EQ3jk4aWmLg03I1D4vxnX2QjEgE=",
@@ -74,7 +108,8 @@
       "inputs": {
         "areofyl-fetch": "areofyl-fetch",
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs_2"
+        "horizon-rust": "horizon-rust",
+        "nixpkgs": "nixpkgs_3"
       }
     }
   },

@@ -15,6 +15,7 @@
       modules = [
         ./common.nix
         ./hosts/hp/configuration.nix
+        inputs.horizon-rust.nixosModules.horizon-server
         home-manager.nixosModules.home-manager
         {
           home-manager = {
