@@ -6,6 +6,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     areofyl-fetch.url = "github:areofyl/fetch";
+    horizon-rust.url = "github:horizon-rust/horizon";
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }: {

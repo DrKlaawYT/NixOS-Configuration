@@ -10,6 +10,7 @@
     ./modules/gtk
     ./modules/fetch
     inputs.areofyl-fetch.homeManagerModules.default
+    inputs.horizon-rust.homeManagerModules.default
   ];
 
   home = {
