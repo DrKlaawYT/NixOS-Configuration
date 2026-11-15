@@ -12,17 +12,17 @@
   outputs = inputs@{ self, nixpkgs, home-manager, ... }: {
     nixosConfigurations.hp = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
+      specialArgs = { inherit inputs; };
       modules = [
         ./common.nix
         ./hosts/hp/configuration.nix
-        inputs.horizon-rust.nixosModules.horizon-server
         home-manager.nixosModules.home-manager
         {
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
             users.drklaaw = import ./home.nix;
-	    extraSpecialArgs = { inherit inputs; };
+            extraSpecialArgs = { inherit inputs; };
             backupFileExtension = "backup";
           };
         }
