@@ -110,7 +110,7 @@
     qbittorrent
     tty-clock
     libreoffice
-    inputs.horizon-rust.packages.x86_64-linux.horizon-launcher
+    appimage-run
 
     cargo
     rustc
