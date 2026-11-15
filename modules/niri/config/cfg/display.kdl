@@ -19,6 +19,6 @@ output "HDMI-A-1" {
     scale 1
     position x=0 y=0
     hot-corners {
-      top-left
+      top-right
     }
 }
