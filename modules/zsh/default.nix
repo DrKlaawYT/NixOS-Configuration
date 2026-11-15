@@ -16,7 +16,8 @@
 	matrix = "cmatrix -C magenta -u 10 -b";
 	chess = "chess-tui -e /run/current-system/sw/bin/stockfish";
 	shizuku = "adb shell /data/app/~~Y4384RD3JKhpmQXo0IgJXQ==/moe.shizuku.privileged.api-A5i5QbT2ZNtjHuGjSTWm5A==/lib/arm64/libshizuku.so";
-  minecraft = "mangohud --dlsym appimage-run /home/drklaaw/horizon-launcher-linux-x86_64.AppImage play --instance horizon";
+  minecraft-rust = "mangohud --dlsym appimage-run /home/drklaaw/horizon-launcher-linux-x86_64.AppImage play --instance horizon";
+  horizon-launcher = "nix-shell ~/horizon-shell.nix --run 'appimage-run ~/horizon-launcher-linux-x86_64.AppImage'"
       };
 
       oh-my-zsh = {
