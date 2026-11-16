@@ -5,7 +5,7 @@
     ./modules/nvim
     ./modules/dms
     ./modules/zsh
-    ./modules/alacritty
+    ./modules/ghostty
     ./modules/niri
     ./modules/gtk
     ./modules/fetch
