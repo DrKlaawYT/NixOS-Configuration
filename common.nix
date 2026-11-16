@@ -119,6 +119,7 @@
     go
 
     alacritty
+    ghostty
     ungoogled-chromium
     ollama
     gparted
