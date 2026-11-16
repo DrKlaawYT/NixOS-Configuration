@@ -9,8 +9,8 @@
     cursor-style-blink = false
     background-opacity = 0.8
     background-opacity-cells = true
-    window-title = Ghostty@CachyOS
-    theme = catppuccin-mocha
+    title = Ghostty@CachyOS
+    theme = Catppuccin Mocha
 
     background = #000000
     foreground = #cdd6f4
@@ -35,21 +35,17 @@
     selection-background = #626880
     selection-word-chars = ,│`|:\"' ()[]{}<>\t
     copy-on-select = clipboard
-    hide-mouse-while-typing = true
+    mouse-hide-while-typing = true
 
     keybind = ctrl+shift+v=paste_from_clipboard
     keybind = ctrl+shift+c=copy_to_clipboard
     keybind = ctrl+l=clear_screen
-    keybind = ctrl+l=unconsumed:text:\f
     keybind = shift+page_up=scroll_page_up
     keybind = shift+page_down=scroll_page_down
     keybind = shift+home=scroll_to_top
     keybind = shift+end=scroll_to_bottom
-    keybind = ctrl+shift+v=paste_from_clipboard
-    keybind = ctrl+shift+c=copy_to_clipboard
-    keybind = ctrl+shift+f=search
-    keybind = ctrl+shift+b=search
+    keybind = ctrl+shift+f=start_search
+    keybind = ctrl+shift+b=search_selection
     keybind = ctrl+0=reset_font_size
   '';
 }
-
