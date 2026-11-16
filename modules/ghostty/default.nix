@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 
 {
   xdg.configFile."ghostty/config".text = ''
@@ -8,6 +8,7 @@
     cursor-style = underline
     cursor-style-blink = false
     background-opacity = 0.8
+    background-opacity-cells = true
     window-title = Ghostty@CachyOS
     theme = catppuccin-mocha
 
