@@ -27,7 +27,7 @@ window-rule {
 }
 
 window-rule {
-  match app-id="Alacritty"
+  match app-id="Ghostty"
 
   open-maximized false
 }

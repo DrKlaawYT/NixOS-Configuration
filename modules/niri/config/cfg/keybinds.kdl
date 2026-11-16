@@ -6,20 +6,20 @@ binds {
     Mod+Shift+Slash                    { show-hotkey-overlay; }
 
     // ─── Applications ───
-    Mod+Return                          hotkey-overlay-title="Open Terminal" { spawn "alacritty"; }
-    Mod+Shift+Return                    hotkey-overlay-title=null { spawn "alacritty" "-e" "tmux"; }
+    Mod+Return                          hotkey-overlay-title="Open Terminal" { spawn "ghostty"; }
+    Mod+Shift+Return                    hotkey-overlay-title=null { spawn "ghostty" "-e" "tmux"; }
     Mod+B                               hotkey-overlay-title="Open Browser" { spawn "librewolf"; }
     Mod+Shift+B                         hotkey-overlay-title=null { spawn "chromium"; }
-    // Mod+M                                hotkey-overlay-title=null { spawn "alacritty" "-e" "/home/drklaaw/.cargo/bin//ratune"; }
+    // Mod+M                                hotkey-overlay-title=null { spawn "ghostty" "-e" "/home/drklaaw/.cargo/bin//ratune"; }
     Mod+M                               hotkey-overlay-title="Open Music" { spawn "Aonsoku"; }
     Mod+Shift+M                         hotkey-overlay-title=null { spawn "spotify"; }
     Mod+G                               hotkey-overlay-title=null { spawn "steam"; }
     Mod+Shift+G                         hotkey-overlay-title=null { spawn "heroic"; }
     Mod+Shift+N                         hotkey-overlay-title="Open Notes" { spawn "obsidian"; }
-    Mod+T                               hotkey-overlay-title="Open Calculator" { spawn "alacritty" "-e" "qalc"; }
-    CTRL+Shift+ESCAPE                   hotkey-overlay-title="Open Task Manager" { spawn "alacritty" "-e" "btop"; }
-    Mod+D                               hotkey-overlay-title="Open Bluetooth Menu" { spawn "alacritty" "-e" "bluetui"; }
-    Mod+Shift+D                         hotkey-overlay-title="Open Network Manager" { spawn "alacritty" "-e" "nmtui"; }
+    Mod+T                               hotkey-overlay-title="Open Calculator" { spawn "ghostty" "-e" "qalc"; }
+    CTRL+Shift+ESCAPE                   hotkey-overlay-title="Open Task Manager" { spawn "ghostty" "-e" "btop"; }
+    Mod+D                               hotkey-overlay-title="Open Bluetooth Menu" { spawn "ghostty" "-e" "bluetui"; }
+    Mod+Shift+D                         hotkey-overlay-title="Open Network Manager" { spawn "ghostty" "-e" "nmtui"; }
     Mod+A                               hotkey-overlay-title=null { spawn "localsend_app"; }
 
     // --- Other ---
@@ -36,7 +36,7 @@ binds {
     Mod+Ctrl+Left                       allow-when-locked=true hotkey-overlay-title="Flip Secondary Display Left" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "270"; }
 
     // Please choose your own file manager.
-    Mod+E                               hotkey-overlay-title="Open Yazi" { spawn "alacritty" "-e" "yazi"; }
+    Mod+E                               hotkey-overlay-title="Open Yazi" { spawn "ghostty" "-e" "yazi"; }
     Mod+Shift+E                         hotkey-overlay-title="Open Nautilus" { spawn "nautilus"; }
 
     // ─── Media Controls ───
