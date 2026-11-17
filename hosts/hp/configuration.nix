@@ -37,7 +37,6 @@
     tea
     lxqt.pavucontrol-qt
     texliveFull
-    librepods
     chess-tui
     stockfish
     heroic
