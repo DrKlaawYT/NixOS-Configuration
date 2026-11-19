@@ -10,6 +10,7 @@
     ./modules/gtk
     ./modules/fetch
     inputs.areofyl-fetch.homeManagerModules.default
+    inputs.ratune.homeManagerModules.default
   ];
 
   home = {
