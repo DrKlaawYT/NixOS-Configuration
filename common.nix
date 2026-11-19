@@ -111,6 +111,12 @@
     tty-clock
     libreoffice
     appimage-run
+    ripgrep
+    lazygit
+    television
+    wiremix
+    broot
+    presenterm
 
     cargo
     rustc
@@ -123,7 +129,6 @@
     ungoogled-chromium
     ollama
     gparted
-    ripgrep
 
     xdg-desktop-portal-gtk
     xwayland-satellite
