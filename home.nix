@@ -9,6 +9,7 @@
     ./modules/niri
     ./modules/gtk
     ./modules/fetch
+    ./modules/ratune
     inputs.areofyl-fetch.homeManagerModules.default
     inputs.ratune.homeManagerModules.default
   ];
