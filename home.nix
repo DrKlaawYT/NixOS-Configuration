@@ -21,6 +21,7 @@
     packages = with pkgs; [
       ydotool
       inputs.ratune.packages.${pkgs.system}.ratune
+      ascii-tris
     ];
   };
 

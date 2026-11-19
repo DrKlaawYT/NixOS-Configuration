@@ -18,6 +18,22 @@
         "type": "github"
       }
     },
+    "ascii-tris": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1785174250,
+        "narHash": "sha256-1YtRGiwm3nwmW+atlPJjONJsmIS5MG/Pa8w98IbMzww=",
+        "owner": "ab-dek",
+        "repo": "ascii-tris",
+        "rev": "e7e649be4d9a65f9ed5078ce8bac58c632978ee8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ab-dek",
+        "repo": "ascii-tris",
+        "type": "github"
+      }
+    },
     "flake-utils": {
       "inputs": {
         "systems": "systems"
@@ -160,6 +176,7 @@
     "root": {
       "inputs": {
         "areofyl-fetch": "areofyl-fetch",
+        "ascii-tris": "ascii-tris",
         "home-manager": "home-manager",
         "horizon-rust": "horizon-rust",
         "nixpkgs": "nixpkgs_3",

@@ -8,6 +8,10 @@
     areofyl-fetch.url = "github:areofyl/fetch";
     horizon-rust.url = "github:horizon-rust/horizon";
     ratune.url = "github:acmagn/ratune";
+    ascii-tris = {
+      url = "github:ab-dek/ascii-tris";
+      flake = false;
+    };
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }: {
