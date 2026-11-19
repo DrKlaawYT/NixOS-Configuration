@@ -15,6 +15,7 @@
     signal-desktop
     telegram-desktop
     discord
+    whatsapp-electron
     prismlauncher
     lavat
     tor-browser
