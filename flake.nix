@@ -7,6 +7,7 @@
     };
     areofyl-fetch.url = "github:areofyl/fetch";
     horizon-rust.url = "github:horizon-rust/horizon";
+    ratune.url = "github:acmagn/ratune";
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }: {
