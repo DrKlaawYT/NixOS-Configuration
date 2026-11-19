@@ -123,6 +123,7 @@
     ungoogled-chromium
     ollama
     gparted
+    ripgrep
 
     xdg-desktop-portal-gtk
     xwayland-satellite
