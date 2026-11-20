@@ -4,6 +4,8 @@
   xdg.configFile."ghostty/config".text = ''
     working-directory = home
     window-inherit-working-directory = false
+    tab-inherit-working-directory = false
+    split-inherit-working-directory = false
     confirm-close-surface = false
     font-family = JetBrainsMono Nerd Font
     font-size = 12
