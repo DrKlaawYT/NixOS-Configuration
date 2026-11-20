@@ -3,6 +3,8 @@
 {
   xdg.configFile."ghostty/config".text = ''
     working-directory = home
+    window-padding-x = 12
+    window-padding-y = 12
     window-inherit-working-directory = false
     tab-inherit-working-directory = false
     split-inherit-working-directory = false
