@@ -3,6 +3,7 @@
 {
   xdg.configFile."ghostty/config".text = ''
     working-directory = home
+    window-inherit-working-directory = false
     font-family = JetBrainsMono Nerd Font
     font-size = 12
     cursor-style = underline
