@@ -1,5 +1,14 @@
 { inputs, config, lib, pkgs, ... }:
 
+let
+  asciiTris = pkgs.rustPlatform.buildRustPackage {
+    pname = "ascii-tris";
+    version = "unstable";
+    src = inputs.ascii-tris;
+    cargoLock.lockFile = "${inputs.ascii-tris}/Cargo.lock";
+  };
+in 
+
 {
   imports = [
     ./modules/nvim
@@ -18,10 +27,11 @@
     username = "drklaaw";
     homeDirectory = "/home/drklaaw";
     stateVersion = "26.05";
-    packages = with pkgs; [
+    packages = (with pkgs; [
       ydotool
+    ]) ++ [
       inputs.ratune.packages.${pkgs.system}.ratune
-      ascii-tris
+      asciiTris
     ];
   };
 
