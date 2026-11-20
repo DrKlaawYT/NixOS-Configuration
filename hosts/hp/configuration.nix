@@ -29,6 +29,7 @@
     obsidian
     spotify
     aonsoku
+    cmus
     gnome-boxes
     kdePackages.kolourpaint
     kdePackages.kdenlive
