@@ -291,6 +291,8 @@
   "floatingWindowSyncGlobal": true,
   "floatingWindowTransparency": 1,
   "floatingWindowForegroundTransparency": 1,
+  "widgetBackgroundColor": "custom",
+  "widgetBackgroundCustomColor": "#000000",
   "niriLayoutBorderSize": -1,
   "mouseAccelSpeed": 0,
   "keyboardLayouts": "us,ua,ru",
@@ -484,6 +486,7 @@
   ],
   "appIdSubstitutions": [],
   "clockDateFormat": "",
+  "rememberLastQuery": false,
   "spotlightSectionViewModes": {
     "apps": "list"
   },
@@ -492,6 +495,7 @@
   },
   "niriOverviewOverlayEnabled": true,
   "niriOverviewLauncherStyle": "full",
+  "dankLauncherV2Size": "large",
   "dankLauncherV2BorderEnabled": false,
   "dankLauncherV2BorderThickness": 2,
   "dashTabs": [
@@ -622,8 +626,8 @@
   "acPostLockMonitorTimeout": 60,
   "lockBeforeSuspend": true,
   "syncModeWithPortal": true,
-  "terminalsAlwaysDark": false,
-  "terminalPalette": "default",
+  "terminalsAlwaysDark": true,
+  "terminalPalette": "high",
   "matugenTemplateHyprland": false,
   "matugenTemplateMangowc": false,
   "matugenTemplateQt5ct": false,

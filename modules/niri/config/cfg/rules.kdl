@@ -31,15 +31,3 @@ window-rule {
 
   open-maximized false
 }
-
-// // idfk tbh
-// layer-rule {
-//   match namespace="spotlight"
-//   baba-is-float true
-// }
-
-layer-rule {
-  match namespace="spotlight"
-
-  opacity 0.8
-}
