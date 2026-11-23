@@ -13,6 +13,7 @@
       flake = false;
     };
     wlctl.url = "github:aashish-thapa/wlctl";
+    drift.url = "github:socatlolmeow/drift";
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }: {

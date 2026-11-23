@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
   imports =
@@ -30,6 +30,7 @@
     spotify
     aonsoku
     cmus
+    inputs.drift.packages.${pkgs.system}.default
     gnome-boxes
     kdePackages.kolourpaint
     kdePackages.kdenlive
