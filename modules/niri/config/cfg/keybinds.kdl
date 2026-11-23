@@ -19,7 +19,7 @@ binds {
     Mod+T                               hotkey-overlay-title="Open Calculator" { spawn "ghostty" "-e" "qalc"; }
     CTRL+Shift+ESCAPE                   hotkey-overlay-title="Open Task Manager" { spawn "ghostty" "-e" "btop"; }
     Mod+D                               hotkey-overlay-title="Open Bluetooth Menu" { spawn "ghostty" "-e" "bluetui"; }
-    Mod+Shift+D                         hotkey-overlay-title="Open Network Manager" { spawn "ghostty" "-e" "nmtui"; }
+    Mod+Shift+D                         hotkey-overlay-title="Open Network Manager" { spawn "ghostty" "-e" "wlctl"; }
     Mod+A                               hotkey-overlay-title=null { spawn "localsend_app"; }
 
     // --- Other ---
