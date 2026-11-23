@@ -47,6 +47,7 @@
     android-tools
     ryubing
     supertuxkart
+    godot
   ];
 
   environment.sessionVariables.XDG_DATA_DIRS = [
