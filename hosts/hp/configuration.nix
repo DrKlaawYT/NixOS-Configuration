@@ -30,7 +30,7 @@
     spotify
     aonsoku
     cmus
-    inputs.drift.packages.${pkgs.system}.default
+    inputs.drift.packages.${pkgs.stdenv.hostPlatform.system}.default
     gnome-boxes
     kdePackages.kolourpaint
     kdePackages.kdenlive

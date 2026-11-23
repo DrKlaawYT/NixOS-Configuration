@@ -30,7 +30,7 @@ in
     packages = (with pkgs; [
       ydotool
     ]) ++ [
-      inputs.ratune.packages.${pkgs.system}.ratune
+      inputs.ratune.packages.${pkgs.pkgs.stdenv.hostPlatform.system}.ratune
       asciiTris
     ];
   };
