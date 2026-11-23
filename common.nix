@@ -88,6 +88,7 @@
     figlet
     btop
     bluetui
+    inputs.wlctl.packages.${pkgs.system}.default
     zip
     unzip
     feh

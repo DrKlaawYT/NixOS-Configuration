@@ -12,6 +12,7 @@
       url = "github:ab-dek/ascii-tris";
       flake = false;
     };
+    wlctl.url = "github:aashish-thapa/wlctl";
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }: {
