@@ -14,6 +14,10 @@
     };
     wlctl.url = "github:aashish-thapa/wlctl";
     drift.url = "github:socatlolmeow/drift";
+    hermes-agent = {
+      url = "github:NousResearch/hermes-agent";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }: {

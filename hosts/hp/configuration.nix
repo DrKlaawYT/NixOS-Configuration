@@ -1,10 +1,9 @@
 { inputs, pkgs, ... }:
 
 {
-  imports =
-    [
+  imports = [
       ./hardware-configuration.nix
-    ];
+  ];
 
   networking = {
     hostName = "hp";
@@ -49,6 +48,7 @@
     ryubing
     supertuxkart
     godot
+    inputs.hermes-agent.nixosModules.default
   ];
 
   environment.sessionVariables.XDG_DATA_DIRS = [
