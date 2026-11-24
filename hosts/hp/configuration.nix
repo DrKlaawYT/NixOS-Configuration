@@ -3,6 +3,7 @@
 {
   imports = [
       ./hardware-configuration.nix
+      inputs.hermes-agent.nixosModules.default
   ];
 
   networking = {
@@ -48,7 +49,6 @@
     ryubing
     supertuxkart
     godot
-    inputs.hermes-agent.nixosModules.default
   ];
 
   environment.sessionVariables.XDG_DATA_DIRS = [
