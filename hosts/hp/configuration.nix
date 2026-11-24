@@ -11,6 +11,18 @@
     networkmanager.enable = true;
   };
 
+  services.hermes-agent = {
+    enable = true;
+    addToSystemPackages = true;
+    workingDirectory = "/var/lib/hermes/workspace";
+
+    settings.terminal = {
+      backend = "local";
+      cwd = ".";
+      timeout = 180;
+    };
+  };
+
   environment.systemPackages = with pkgs; [
     signal-desktop
     telegram-desktop
