@@ -118,6 +118,8 @@
     wiremix
     broot
     presenterm
+    ffmpeg
+    pnpm
 
     cargo
     rustc
