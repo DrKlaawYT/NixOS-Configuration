@@ -19,7 +19,6 @@
       provider = "nous";
       default = "stepfun/step-3.7-flash:free";
     };
-    environmentFiles = [ config.sops.secrets."hermes-env".path ];
 
     settings.terminal = {
       backend = "local";
