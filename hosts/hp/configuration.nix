@@ -15,6 +15,11 @@
     enable = true;
     addToSystemPackages = true;
     workingDirectory = "/var/lib/hermes/workspace";
+    settings.model = {
+      provider = "nous";
+      default = "stepfun/step-3.7-flash:free";
+    };
+    environmentFiles = [ config.sops.secrets."hermes-env".path ];
 
     settings.terminal = {
       backend = "local";
