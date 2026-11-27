@@ -30,7 +30,7 @@
   };
 
   services = {
-    udev.extraModules = ''
+    udev.extraRules = ''
       KERNEL=="uinput", GROUP="input", TAG+="uaccess"
     '';
     flatpak.enable = true;
