@@ -7,6 +7,7 @@
       systemd-boot.enable = true;
       efi.canTouchEfiVariables = true;
     };
+    kernelModules = [ "uinput" ];
     plymouth = {
       enable = true;
       theme = "bgrt";
@@ -29,6 +30,11 @@
   };
 
   services = {
+    udev.extraModules = ''
+      KERNEL=="uinput", GROUP="input", TAG+="uaccess"
+    '';
+    flatpak.enable = true;
+    upower.enable = true;
     xserver.xkb = {
       layout = "us";
       variant = "";
@@ -60,7 +66,7 @@
 
   users.users."drklaaw" = {
     isNormalUser = true;
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [ "networkmanager" "wheel" "input" ];
     packages = with pkgs; [];
     shell = pkgs.zsh;
   };
@@ -76,9 +82,6 @@
     };
   };
   
-  services.flatpak.enable = true;
-  services.upower.enable = true;
-
   environment.systemPackages = with pkgs; [
     vim
     wget
@@ -148,6 +151,7 @@
   hardware.bluetooth.enable = true;
   hardware.graphics.enable = true;
   hardware.graphics.enable32Bit = true;
+  hardware.uinput.enable = true;
 
   nixpkgs.config.allowUnfree = true;
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
