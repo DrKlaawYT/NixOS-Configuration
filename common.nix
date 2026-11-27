@@ -123,6 +123,8 @@
     presenterm
     ffmpeg
     pnpm
+    speedtest-cli
+    wine
 
     cargo
     rustc
