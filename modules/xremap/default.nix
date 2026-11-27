@@ -3,10 +3,11 @@
 {
   xdg.configFile."xremap/config".text = ''
     keymap:
-      - remap:
-          Alt-Backspace: [Ctrl+Backspace]
-          Super_L-Backspace: [home, Shift-End, Backspace]
-          Super_R-Backspace: [home, Shift-End, Backspace]
+      - name: default
+        remap:
+          Alt-Backspace: [C-Backspace]
+          Super_L-Backspace: [Home, S-End, Backspace]
+          Super_R-Backspace: [Home, S-End, Backspace]
   '';
 
   home.packages = with pkgs; [
