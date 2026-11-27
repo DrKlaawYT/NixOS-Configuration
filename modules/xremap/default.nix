@@ -9,7 +9,7 @@
           Super_R-Backspace: [home, Shift-End, Backspace]
   '';
 
-  environment.systemPackages = with pkgs; [
+  home.packages = with pkgs; [
     xremap
   ];
 }
