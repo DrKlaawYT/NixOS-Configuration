@@ -127,11 +127,11 @@
     python3
     go
 
-    alacritty
     ghostty
     ungoogled-chromium
     ollama
     gparted
+    xremap
 
     xdg-desktop-portal-gtk
     xwayland-satellite
