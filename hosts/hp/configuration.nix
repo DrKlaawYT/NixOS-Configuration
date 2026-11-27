@@ -17,7 +17,7 @@
     workingDirectory = "/var/lib/hermes/workspace";
     settings.model = {
       provider = "nous";
-      default = "stepfun/step-3.7-flash:free";
+      default = "upstage/solar-mini4:free";
     };
 
     settings.terminal = {
