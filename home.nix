@@ -19,6 +19,7 @@ in
     ./modules/gtk
     ./modules/fetch
     ./modules/ratune
+    ./modules/xremap
     inputs.areofyl-fetch.homeManagerModules.default
     inputs.ratune.homeManagerModules.default
   ];
