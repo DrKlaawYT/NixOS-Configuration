@@ -1,6 +1,9 @@
 { config, pkgs, inputs, ... }:
 
 {
+  nixpkgs.overlays = [
+    inputs.nix-cachyos-kernel.overlays.pinned
+  ];
   boot = {
     kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest;
     loader = {
@@ -91,7 +94,7 @@
     figlet
     btop
     bluetui
-    inputs.wlctl.packages.${pkgs.pkgs.stdenv.hostPlatform.system}.default
+    inputs.wlctl.packages.${pkgs.stdenv.hostPlatform.system}.default
     zip
     unzip
     feh
