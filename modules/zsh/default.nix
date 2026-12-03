@@ -8,7 +8,7 @@
       syntaxHighlighting.enable = true;
 
       shellAliases = {
-        ff = "fastfetch";
+        ff = "fastfetch --logo aperture";
         f = "fetch";
         s = "ssh drklaaw@100.105.167.121";
         rebuild-hp = "sudo nixos-rebuild switch --flake /etc/nixos#hp";
