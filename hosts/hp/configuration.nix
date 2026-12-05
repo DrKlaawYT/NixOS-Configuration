@@ -66,6 +66,7 @@
     ryubing
     supertuxkart
     godot
+    ani-cli
   ];
 
   environment.sessionVariables.XDG_DATA_DIRS = [
