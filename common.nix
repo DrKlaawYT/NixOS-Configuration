@@ -92,6 +92,10 @@
     btop
     bluetui
     inputs.wlctl.packages.${pkgs.stdenv.hostPlatform.system}.default
+    proton-vpn-cli
+    tor
+    monero-cli
+    monero-gui
     zip
     unzip
     feh
