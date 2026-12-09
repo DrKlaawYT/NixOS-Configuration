@@ -31,6 +31,7 @@
     signal-desktop
     telegram-desktop
     discord
+    vencord
     whatsapp-electron
     prismlauncher
     lavat
