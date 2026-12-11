@@ -68,6 +68,7 @@
     supertuxkart
     godot
     ani-cli
+    chatgpt
   ];
 
   environment.sessionVariables.XDG_DATA_DIRS = [
