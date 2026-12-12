@@ -72,7 +72,15 @@
   };
 
   programs = {
-    nix-ld.enable = true;
+    nix-ld = {
+      enable = true;
+      libraries = with pkgs; [
+        alsa-lib
+        stdenv.cc.cc.lib
+        zlib
+        openssl
+      ];
+    };
     niri.enable = true;
     dux-shell.enable = true;
     steam.enable = true;
