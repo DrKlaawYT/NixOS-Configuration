@@ -72,6 +72,7 @@
   };
 
   programs = {
+    nix-ld.enable = true;
     niri.enable = true;
     dux-shell.enable = true;
     steam.enable = true;
