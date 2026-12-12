@@ -78,6 +78,7 @@
         alsa-lib
         libxkbcommon
         libpulseaudio
+        wayland
         stdenv.cc.cc.lib
         zlib
         openssl
