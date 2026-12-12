@@ -76,6 +76,7 @@
       enable = true;
       libraries = with pkgs; [
         alsa-lib
+        libxkbcommon
         stdenv.cc.cc.lib
         zlib
         openssl
