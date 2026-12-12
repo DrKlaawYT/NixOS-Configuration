@@ -77,6 +77,7 @@
       libraries = with pkgs; [
         alsa-lib
         libxkbcommon
+        libpulseaudio
         stdenv.cc.cc.lib
         zlib
         openssl
