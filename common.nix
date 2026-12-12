@@ -79,6 +79,7 @@
         libxkbcommon
         libpulseaudio
         wayland
+        vulkan-loader
         stdenv.cc.cc.lib
         zlib
         openssl
