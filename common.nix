@@ -102,6 +102,7 @@
     zsh
     fastfetch
     figlet
+    bonsai
     btop
     bluetui
     inputs.wlctl.packages.${pkgs.stdenv.hostPlatform.system}.default

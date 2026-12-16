@@ -57,6 +57,7 @@
     gh
     tea
     lxqt.pavucontrol-qt
+    easyeffects
     texliveFull
     chess-tui
     stockfish
