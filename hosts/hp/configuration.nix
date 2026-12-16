@@ -30,7 +30,6 @@
   environment.systemPackages = with pkgs; [
     signal-desktop
     telegram-desktop
-    discord
     vencord
     whatsapp-electron
     prismlauncher
