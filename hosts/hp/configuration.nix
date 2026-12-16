@@ -34,6 +34,7 @@
     vencord
     whatsapp-electron
     prismlauncher
+    vinegar
     lavat
     tor-browser
     librewolf
