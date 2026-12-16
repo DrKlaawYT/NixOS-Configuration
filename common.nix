@@ -153,6 +153,7 @@
     ghostty
     ungoogled-chromium
     ollama
+    openwebui
     gparted
 
     xdg-desktop-portal-gtk
