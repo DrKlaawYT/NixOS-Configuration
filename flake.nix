@@ -28,6 +28,7 @@
       modules = [
         ./common.nix
         ./hosts/hp/configuration.nix
+        inputs.nix-flatpak.nixosModules.nix-flatpak
         home-manager.nixosModules.home-manager
         {
           home-manager = {
