@@ -185,4 +185,11 @@
   nixpkgs.config.allowUnfree = true;
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   system.stateVersion = "26.05"; # don't touch this
+
+  swapDevices = [
+    {
+      device = "/swapfile2";
+      size = 8192;
+    }
+  ];
 }
