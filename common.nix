@@ -33,7 +33,15 @@
     udev.extraRules = ''
       KERNEL=="uinput", GROUP="input", TAG+="uaccess"
     '';
-    flatpak.enable = true;
+    flatpak = {
+      enable = true;
+
+      packages = [
+        "org.vinegarhq.Sober"
+      ];
+
+      update.onActivation = true;
+    };
     upower.enable = true;
     xserver.xkb = {
       layout = "us";
