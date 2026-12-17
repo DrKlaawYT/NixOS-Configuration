@@ -71,6 +71,8 @@
       enable = true;
     };
 
+    ollama.enable = true;
+
     open-webui = {
       enable = true;
       host = "127.0.0.1";
