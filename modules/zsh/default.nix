@@ -10,7 +10,7 @@
       shellAliases = {
         ff = "fastfetch --logo aperture";
         f = "fetch";
-        s = "ssh drklaaw@100.105.167.121";
+        s = "ssh root@100.105.167.121";
         rebuild-hp = "sudo nixos-rebuild switch --flake /etc/nixos#hp";
         upgrade = "sudo nixos-rebuild switch --upgrade";
 	matrix = "cmatrix -C magenta -u 10 -b";
