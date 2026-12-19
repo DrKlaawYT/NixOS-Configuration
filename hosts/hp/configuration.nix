@@ -16,8 +16,9 @@
     addToSystemPackages = true;
     workingDirectory = "/var/lib/hermes/workspace";
     settings.model = {
-      provider = "nous";
-      default = "upstage/solar-mini4:free";
+      provider = "openai-codex";
+      default = "gpt-6.3-astra";
+      base_url = "https://chatgpt.com/backend-api/codex";
     };
 
     settings.terminal = {
