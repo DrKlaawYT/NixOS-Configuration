@@ -73,6 +73,12 @@
     chatgpt
   ];
 
+  systemd.tmpfiles.rules = [
+    "a+ /home/drklaaw - - - - u:hermes:x"
+    "a+ \"/home/drklaaw/human beings in our year\" - - - - u:hermes:rwx,m::rwx"
+    "a+ \"/home/drklaaw/human beings in our year/agent-notes.txt\" - - - - u:hermes:rw,m::rw"
+  ];
+
   environment.sessionVariables.XDG_DATA_DIRS = [
     "${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}"
     "/run/current-system/sw/share"
