@@ -651,7 +651,7 @@
   "notificationOverlayEnabled": true,
   "notificationPopupBodyInvokesAction": true,
   "lockScreenPowerOffMonitorsOnLock": true,
-  "lockAtStartup": true,
+  "lockAtStartup": false,
   "lockScreenVideoEnabled": false,
   "notificationShowTimeoutBar": true,
   "notificationPopupPosition": 0,
