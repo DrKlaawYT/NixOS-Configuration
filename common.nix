@@ -87,10 +87,6 @@
     shell = pkgs.zsh;
   };
 
-  systemd.tmpfiles.rules = [
-    "a+ /home/drklaaw/ - - - - u:hermes:--x,g::---,m::--x"
-  ];
-
   programs = {
     nix-ld = {
       enable = true;
