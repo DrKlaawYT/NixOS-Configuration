@@ -159,7 +159,7 @@
     pnpm
     speedtest-cli
     wine
-    notify-send
+    libnotify
 
     cargo
     rustc
