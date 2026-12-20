@@ -12,7 +12,7 @@
         f = "fetch";
         ssh-pve = "ssh root@100.105.167.120";
         ssh-media = "ssh drklaaw@100.105.167.121";
-        ssh-nextcloud = "ssh drklaaw@100.105.167.122"
+        ssh-nextcloud = "ssh drklaaw@100.105.167.122";
         rebuild-hp = "sudo nixos-rebuild switch --flake /etc/nixos#hp";
         upgrade = "sudo nixos-rebuild switch --upgrade";
 	matrix = "cmatrix -C magenta -u 10 -b";
