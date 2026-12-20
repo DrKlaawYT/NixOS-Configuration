@@ -160,6 +160,7 @@
     speedtest-cli
     wine
     libnotify
+    nextcloud-client
 
     cargo
     rustc
