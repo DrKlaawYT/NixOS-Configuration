@@ -15,6 +15,7 @@ in
     ./modules/dms
     ./modules/zsh
     ./modules/ghostty
+    ./modules/alacritty
     ./modules/niri
     ./modules/gtk
     ./modules/fetch
