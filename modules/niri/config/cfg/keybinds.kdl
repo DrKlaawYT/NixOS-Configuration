@@ -6,7 +6,8 @@ binds {
     Mod+Shift+Slash                    { show-hotkey-overlay; }
 
     // ─── Applications ───
-    Mod+Return                          hotkey-overlay-title="Open Terminal" { spawn "ghostty"; }
+    Mod+Return                          hotkey-overlay-title="Open Terminal" { spawn "alacritty"; }
+    Mod+Alt+Return                          hotkey-overlay-title="Open Second Terminal" { spawn "ghostty"; }
     Mod+Shift+Return                    hotkey-overlay-title=null { spawn "ghostty" "-e" "tmux"; }
     Mod+B                               hotkey-overlay-title="Open Browser" { spawn "librewolf"; }
     Mod+Shift+B                         hotkey-overlay-title=null { spawn "chromium"; }
