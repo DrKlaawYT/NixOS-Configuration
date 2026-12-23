@@ -693,7 +693,7 @@
         "systemTray",
         {
           "id": "appsDock",
-          "enabled": true,
+          "enabled": false,
           "launcherEnabled": false,
           "appsDockEnlargeOnHover": false,
           "appsDockEnlargePercentage": 125
