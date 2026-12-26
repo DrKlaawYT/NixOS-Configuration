@@ -43,6 +43,7 @@
       update.onActivation = true;
     };
     upower.enable = true;
+    displayManager.ly.enable = true;
     xserver.xkb = {
       layout = "us";
       variant = "";
