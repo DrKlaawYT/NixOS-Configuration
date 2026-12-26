@@ -28,6 +28,9 @@
         timeout = 180;
       };
     };
+  };
+
+  programs = {
     ydotoold.enable = true;
   };
 
@@ -74,6 +77,7 @@
     godot
     ani-cli
     chatgpt
+    ydotool
   ];
 
   systemd.tmpfiles.rules = [
