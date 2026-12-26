@@ -11,21 +11,24 @@
     networkmanager.enable = true;
   };
 
-  services.hermes-agent = {
-    enable = true;
-    addToSystemPackages = true;
-    workingDirectory = "/var/lib/hermes/workspace";
-    settings.model = {
-      provider = "openai-codex";
-      default = "gpt-6.3-astra";
-      base_url = "https://chatgpt.com/backend-api/codex";
-    };
+  services = {
+    hermes-agent = {
+      enable = true;
+      addToSystemPackages = true;
+      workingDirectory = "/var/lib/hermes/workspace";
+      settings.model = {
+        provider = "openai-codex";
+        default = "gpt-6.3-astra";
+        base_url = "https://chatgpt.com/backend-api/codex";
+      };
 
-    settings.terminal = {
-      backend = "local";
-      cwd = ".";
-      timeout = 180;
+      settings.terminal = {
+        backend = "local";
+        cwd = ".";
+        timeout = 180;
+      };
     };
+    ydotool.enable = true;
   };
 
   environment.systemPackages = with pkgs; [
