@@ -31,7 +31,7 @@
   };
 
   programs = {
-    ydotoold.enable = true;
+    ydotool.enable = true;
   };
 
   environment.systemPackages = with pkgs; [
