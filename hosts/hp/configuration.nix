@@ -28,7 +28,7 @@
         timeout = 180;
       };
     };
-    ydotool.enable = true;
+    ydotoold.enable = true;
   };
 
   environment.systemPackages = with pkgs; [
