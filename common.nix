@@ -43,7 +43,10 @@
       update.onActivation = true;
     };
     upower.enable = true;
-    displayManager.ly.enable = true;
+    displayManager.ly = {
+      enable = true;
+      settings.tty = 1;
+    };
     xserver.xkb = {
       layout = "us";
       variant = "";
