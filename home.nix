@@ -40,7 +40,7 @@ in
   programs = {
     git = {
       enable = true;
-      settings.drklaaw = {
+      settings.user = {
         name = "Lucas Zabolotskyy";
         email = "luc.zabol@proton.me";
       };
