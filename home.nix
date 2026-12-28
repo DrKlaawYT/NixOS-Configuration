@@ -49,7 +49,7 @@ in
     gh = {
       enable = true;
       gitCredentialHelper.enable = true;
-    }
+    };
     neovim.enable = true;
   };
 }
