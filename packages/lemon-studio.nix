@@ -11,7 +11,7 @@ let
 
   src = fetchurl {
     url = "https://github.com/ItsAlphaNeon/Lemon-Studio/releases/download/nightly-${version}/LemonStudioNightly.AppImage";
-    hash = lib.fakeHash;
+    hash = "sha256-SFURuFycLwIxRRcCTOExcnclW9JYkK9DebAgLNpaWeE=";
   };
 
   desktopItem = makeDesktopItem {
