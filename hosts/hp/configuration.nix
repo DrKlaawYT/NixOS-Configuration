@@ -78,6 +78,7 @@
     ani-cli
     chatgpt
     ydotool
+    antimicrox
   ];
 
   systemd.tmpfiles.rules = [
