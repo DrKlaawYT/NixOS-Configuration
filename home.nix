@@ -45,6 +45,11 @@ in
         email = "luc.zabol@proton.me";
       };
     };
+
+    gh = {
+      enable = true;
+      gitCredentialHelper.enable = true;
+    }
     neovim.enable = true;
   };
 }
