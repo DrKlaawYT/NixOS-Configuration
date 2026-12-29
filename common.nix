@@ -116,6 +116,7 @@
     btop
     bluetui
     inputs.wlctl.packages.${pkgs.stdenv.hostPlatform.system}.default
+    wl-clip-persist
     proton-vpn-cli
     tor
     monero-cli
