@@ -26,6 +26,7 @@ binds {
     Mod+Space                           hotkey-overlay-title="Open Spotlight Search" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
     Mod+Shift+Space                     hotkey-overlay-title="Open Wallpaper Selector" { spawn "dms" "ipc" "call" "wallpaperCarousel" "open"; }
     Mod+ALT+Shift+L                     hotkey-overlay-title="Lock Screen" { spawn "dms" "ipc" "lock" "lock"; }
+    Mod+V                               hotkey-overlay-title="Open Clipboard History" { spawn "dms" "ipc" "call" "clipboard" "toggle"; }
     Mod+Down                            allow-when-locked=true hotkey-overlay-title="Flip Primary Display Down" { spawn "niri" "msg" "output" "eDP-1" "transform" "normal"; }
     Mod+Right                           allow-when-locked=true hotkey-overlay-title="Flip Primary Display Right" { spawn "niri" "msg" "output" "eDP-1" "transform" "90"; }
     Mod+Up                              allow-when-locked=true hotkey-overlay-title="Flip Primary Display Up" { spawn "niri" "msg" "output" "eDP-1" "transform" "180"; }
@@ -36,8 +37,8 @@ binds {
     Mod+Ctrl+Left                       allow-when-locked=true hotkey-overlay-title="Flip Secondary Display Left" { spawn "niri" "msg" "output" "HDMI-A-1" "transform" "270"; }
 
     // Please choose your own file manager.
-    Mod+E                               hotkey-overlay-title="Open Yazi" { spawn "ghostty" "-e" "yazi"; }
-    Mod+Shift+E                         hotkey-overlay-title="Open Nautilus" { spawn "nautilus"; }
+    Mod+E                               hotkey-overlay-title="Open Nautilus" { spawn "nautilus"; }
+    Mod+Shift+E                         hotkey-overlay-title="Open Yazi" { spawn "ghostty" "-e" "yazi"; }
 
     // ─── Media Controls ───
     XF86AudioRaiseVolume                allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_SINK@" "0.05+"; }
@@ -163,8 +164,8 @@ binds {
     Mod+Shift+Equal                     { set-window-height "+10%"; }
 
     // ─── Modes ───
-    Mod+V                               { toggle-window-floating; }
-    Mod+Shift+V                         { switch-focus-between-floating-and-tiling; }
+    Mod+P                               { toggle-window-floating; }
+    Mod+Shift+P                         { switch-focus-between-floating-and-tiling; }
     Mod+F                               { maximize-column; }
     Mod+Shift+F                         { fullscreen-window; }
     Mod+W                               { toggle-column-tabbed-display; }
