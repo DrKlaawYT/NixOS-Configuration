@@ -11,8 +11,8 @@ binds {
     Mod+B                               hotkey-overlay-title="Open Browser" { spawn "librewolf"; }
     Mod+Shift+B                         hotkey-overlay-title=null { spawn "chromium"; }
     // Mod+M                                hotkey-overlay-title=null { spawn "ghostty" "-e" "/home/drklaaw/.cargo/bin//ratune"; }
-    Mod+M                               hotkey-overlay-title="Open Music" { spawn "Aonsoku"; }
-    Mod+Shift+M                         hotkey-overlay-title=null { spawn "ghostty" "-e" "ytm"; }
+    Mod+M                               hotkey-overlay-title=null { spawn "ghostty" "-e" "ytm"; }
+    Mod+Shift+M                         hotkey-overlay-title="Open Music" { spawn "Aonsoku"; }
     Mod+G                               hotkey-overlay-title=null { spawn "steam"; }
     Mod+Shift+G                         hotkey-overlay-title=null { spawn "heroic"; }
     Mod+Shift+N                         hotkey-overlay-title="Open Notes" { spawn "obsidian"; }
