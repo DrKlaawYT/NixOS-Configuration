@@ -72,6 +72,11 @@
       host = "127.0.0.1";
       port = 8080;
     };
+
+    mullvad-vpn = {
+      enable = true;
+      gui.enable = true;
+    };
   };
 
   users.users."drklaaw" = {
@@ -117,6 +122,7 @@
     bluetui
     inputs.wlctl.packages.${pkgs.stdenv.hostPlatform.system}.default
     wl-clip-persist
+    proton-vpn
     proton-vpn-cli
     tor
     monero-cli
@@ -165,6 +171,8 @@
 
     ghostty
     ungoogled-chromium
+    mullvad-browser
+    ddgr
     ollama
     open-webui
     gparted
