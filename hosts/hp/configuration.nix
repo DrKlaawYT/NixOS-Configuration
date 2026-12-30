@@ -54,7 +54,7 @@
     spotify
     aonsoku
     cmus
-    inputs.drift.packages.${pkgs.stdenv.hostPlatform.system}.default
+    # inputs.drift.packages.${pkgs.stdenv.hostPlatform.system}.default
     gnome-boxes
     pinta
     kdePackages.kolourpaint

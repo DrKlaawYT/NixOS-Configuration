@@ -14,6 +14,10 @@
     };
     wlctl.url = "github:aashish-thapa/wlctl";
     drift.url = "github:socatlolmeow/drift";
+    ytm-player = {
+      url = "github:peternaame-boop/ytm-player";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     hermes-agent = {
       url = "github:NousResearch/hermes-agent";
       inputs.nixpkgs.url = "github:NixOS/nixpkgs/f9a75f41be3a74eab55d3a7679d34ad6cc0da977";

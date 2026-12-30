@@ -31,6 +31,7 @@ in
     packages = (with pkgs; [
       ydotool
       (callPackage ./packages/lemon-studio.nix {})
+      inputs.ytm-player.packages.${pkgs.stdenv.hostPlatform.system}.default
     ]) ++ [
       inputs.ratune.packages.${pkgs.pkgs.stdenv.hostPlatform.system}.ratune
       asciiTris
