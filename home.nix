@@ -36,6 +36,14 @@ in
       inputs.ratune.packages.${pkgs.pkgs.stdenv.hostPlatform.system}.ratune
       asciiTris
     ];
+    xdg.desktopEntries.chatgpt = {
+      name = "ChatGPT";
+      comment = "ChatGPT by OpenAI";
+      exec = "env NIXOS_OZONE_WL=1 chatgpt %U";
+      icon = "chatgpt";
+      terminal = false;
+      categories = [ "Utility" "Development" ];
+    };
   };
 
   programs = {
