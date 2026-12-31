@@ -38,6 +38,10 @@ in
       asciiTris
     ];
     sessionVariables.NIXOS_OZONE_WL = "1";
+    sessionPath = [
+      "$HOME/.local/bin/"
+      "$HOME/AppImages"
+    ];
   };
 
   programs = {
