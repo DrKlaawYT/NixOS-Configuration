@@ -31,3 +31,32 @@ window-rule {
 
   open-maximized false
 }
+
+window-rule {
+    match title="^BetterCrewLink Overlay$"
+
+    open-floating true
+    open-maximized false
+    open-focused false
+
+    border {
+        off
+    }
+
+    focus-ring {
+        off
+    }
+
+    shadow {
+        off
+    }
+
+    background-effect {
+        blur false
+    }
+
+    geometry-corner-radius 0
+    clip-to-geometry false
+
+    default-floating-position x=0 y=0 relative-to="top-left"
+}
