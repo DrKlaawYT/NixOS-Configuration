@@ -135,6 +135,7 @@
     cowsay
     qrrs
     tmux
+    zellij
     mangohud
     gamemode
     ncdu
