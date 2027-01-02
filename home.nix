@@ -33,6 +33,8 @@ in
       ydotool
       (callPackage ./packages/lemon-studio.nix {})
       pear-desktop
+      tutanota-desktop
+      protonmail-desktop
     ]) ++ [
       inputs.ratune.packages.${pkgs.pkgs.stdenv.hostPlatform.system}.ratune
       asciiTris
