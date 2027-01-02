@@ -72,6 +72,7 @@
     sunshine
     moonlight-qt
     android-tools
+    scrcpy
     ryubing
     supertuxkart
     godot
